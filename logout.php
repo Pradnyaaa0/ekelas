@@ -1,0 +1,9 @@
+<?php
+// logout.php
+session_start();
+session_unset();         // Hapus semua variabel session
+session_destroy();       // Hancurkan session
+
+// Redirect ke halaman index atau login
+header("Location: index.php");
+exit();
